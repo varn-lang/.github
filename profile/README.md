@@ -9,7 +9,10 @@ Varn is a statically typed programming language with a TypeScript-like surface a
 | [varn](https://github.com/varn-lang/varn) | Compiler, VM, JIT, standard library and tooling |
 | [docs](https://github.com/varn-lang/docs) | Official documentation |
 | [vscode](https://github.com/varn-lang/vscode) | VS Code extension (syntax, language support) |
-| [varn-demo-pkg](https://github.com/varn-lang/varn-demo-pkg) | Example package |
+| [varn-demo-pkg](https://github.com/varn-lang/varn-demo-pkg) | Package template |
+| [varn-grammar](https://github.com/varn-lang/varn-grammar) | TextMate grammar (`source.vn`) |
+| [rfcs](https://github.com/varn-lang/rfcs) | Language and tooling proposals |
+| [awesome-varn](https://github.com/varn-lang/awesome-varn) | Curated community resources |
 
 - Ask questions and share ideas in [Discussions](https://github.com/varn-lang/varn/discussions).
 - Report bugs in [Issues](https://github.com/varn-lang/varn/issues).
