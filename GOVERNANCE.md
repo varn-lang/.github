@@ -1,0 +1,27 @@
+# Gobernanza
+
+## Roles
+
+- **Mantenedor**: decide qué entra. Hoy, el dueño del proyecto (`@carlos-burelo`).
+- **Contribuidor**: cualquiera que envíe issues o PRs.
+
+## Cómo se decide
+
+| Tipo de cambio | Camino |
+|---|---|
+| Fix, refactor interno, std sin cambio de contrato | PR, revisión del mantenedor |
+| Cambio en sintaxis, semántica, tipos o API pública de `std:*` | Propuesta en un issue antes del PR |
+| Decisión de arquitectura del compilador o runtime | Justificada en el mensaje del commit |
+
+Un cambio incompatible exige
+declarar ganancia, cómo se verifica y qué se borra (Ley 10 de [`AGENTS.md`](AGENTS.md)).
+
+## Requisitos de un PR
+
+- Un cambio por commit (Ley 9).
+- La matriz de validación de [`CONTRIBUTING.md`](CONTRIBUTING.md) en verde.
+- Entrada en [`CHANGELOG.md`](CHANGELOG.md) si el cambio es visible al usuario.
+
+## Seguridad
+
+Vulnerabilidades: ver [`SECURITY.md`](SECURITY.md). No abrir issues públicos.
